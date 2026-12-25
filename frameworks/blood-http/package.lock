@@ -4,8 +4,8 @@ Lock {
       name: "bh"
       url: "https://github.com/Vivalldi/blood-http.git"
       version: "0.2.0"
-      commit: "5a50a2fc87aa879157958e09acb12ad6102d9499"
-      hash: "blake3:f9b5bb69a10ba3c9d6add790f9fa5f54b97facddb57aa0a25e9f1472dbcfd56c"
+      commit: "25d60a1e5ba79fe2f4ec9ab2287cfabc9da5d367"
+      hash: "blake3:853e4127ecc33e3cce1fe75766d56659f6c1eb80bc6111a817dc5edcf2e53213"
       deps: ["http"]
       caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler]
       allow_ffi: true
