@@ -5,7 +5,7 @@ Package {
     deps: [
         Dep {
             name: "bh"
-            source: .Git { url: "https://github.com/Vivalldi/blood-http.git", rev: "25d60a1e5ba79fe2f4ec9ab2287cfabc9da5d367" }
+            source: .Git { url: "https://github.com/Vivalldi/blood-http.git", rev: "6079a62fd4413ba6802e1e3a003a66e4df4d3d7b" }
             caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler]
             allow_ffi: true
         }
